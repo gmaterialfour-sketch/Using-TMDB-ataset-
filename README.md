@@ -1,33 +1,33 @@
-# 🎬 moviePortal
+# moviePortal
 
 A movie discovery platform built with Next.js 14, PostgreSQL, and Elasticsearch for typo-tolerant search.
 
 ---
 
-## 🛠️ Requirements (Prerequisites)
+## Requirements (Prerequisites)
 
 Before running the project, ensure you have the following installed:
 
 1.  **Node.js (v18 or higher):** To run the Next.js application and ingestion scripts.
 2.  **Docker Desktop:** To run the infrastructure (PostgreSQL, Keycloak, Elasticsearch, Redis).
 3.  **Git:** To manage the source code.
-4.  **TMDB API Key:** Required for fetching movie data (already configured in `.env.local`).
+4.  **TMDB API Key:** Required for fetching movie data. Set your own key in `.env.local` and keep that file out of version control.
 
 ---
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 The platform is built using a modern distributed architecture:
 
-1.  **Frontend (Next.js 14):** High-performance React application using the App Router.
+1.  **Frontend (Next.js 14):** React application using the App Router.
 2.  **Database (PostgreSQL 16):** Stores relational data for movies, persons, and users.
 3.  **Search (Elasticsearch):** Powers advanced, typo-tolerant search capabilities.
-4.  **Auth (Keycloak):** Enterprise-grade Identity and Access Management.
+4.  **Auth (Keycloak):** Identity and access management.
 5.  **Cache (Redis):** Ready for high-speed data caching.
 
 ---
 
-## 🚦 How to Operate & Run
+## How to Operate & Run
 
 ### 1. Start the Infrastructure
 Open your terminal in the project folder and run:
@@ -65,7 +65,7 @@ Open **[http://localhost:4005](http://localhost:4005)** in your browser.
 
 ---
 
-## 📂 File Architecture (What each file does)
+## File Architecture (What each file does)
 
 | File / Folder | Purpose |
 | :--- | :--- |
@@ -83,6 +83,6 @@ Open **[http://localhost:4005](http://localhost:4005)** in your browser.
 
 ---
 
-## 🛑 How to Stop
+## How to Stop
 1.  **Stop App:** Press `Ctrl + C` in the terminal running the web server.
 2.  **Stop Containers:** Run `docker compose down` to free up system resources.
